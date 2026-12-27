@@ -26,7 +26,7 @@ import { pluginCustomCopyButton } from "./src/plugins/expressive-code/custom-cop
 
 // https://astro.build/config
 export default defineConfig({
-	site: process.env.SITE_URL || process.env.CF_PAGES_URL || "http://localhost:4321",
+	site: process.env.SITE_URL || "https://mylong-blog.pages.dev",
 	base: process.env.BASE_PATH || "/",
 	output: "static",
 	trailingSlash: "always",
