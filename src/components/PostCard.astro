@@ -1,0 +1,33 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { Icon } from "astro-icon/components";
+import { getDir, getCategoryUrl, getPostUrlBySlug, getTagUrl } from "../utils/url-utils";
+import ImageWrapper from "./misc/ImageWrapper.astro";
+
+interface Props {
+    entry: CollectionEntry<"posts">;
+    style: string;
+}
+const { entry, style } = Astro.props;
+const { title, category, tags, published, image, description } = entry.data;
+const link = getPostUrlBySlug(entry.slug);
+const { remarkPluginFrontmatter: stats } = await entry.render();
+const day = published.toISOString().slice(0, 10);
+---
+<article class="note-card card-base onload-animation" style={style}>
+    <div class="note-text">
+        <div class="note-meta">
+            {category && <a href={getCategoryUrl(category)}>{category}</a>}
+            <time datetime={day}>{day}</time>
+            <span><Icon name="material-symbols:schedule-outline-rounded" />{stats.minutes} 分钟</span>
+        </div>
+        <h2><a href={link}>{title}</a></h2>
+        <p>{description || stats.excerpt}</p>
+        <div class="note-tags">
+            {tags.map(tag => <a href={getTagUrl(tag)}># {tag}</a>)}
+        </div>
+    </div>
+    {image && <a class="note-image" href={link} aria-label={title} tabindex="-1">
+        <ImageWrapper src={image} basePath={"content/posts/" + getDir(entry.id)} alt="" class="w-full h-full"/>
+    </a>}
+</article>

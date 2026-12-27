@@ -1,0 +1,29 @@
+---
+import { Icon } from "astro-icon/components";
+import { getSortedPostsList, getCategoryList, getTagList } from "../../utils/content-utils";
+import { profileConfig as profile } from "../../config";
+import { url } from "../../utils/url-utils";
+import ImageWrapper from "../misc/ImageWrapper.astro";
+
+const [posts, categories, tags] = await Promise.all([getSortedPostsList(), getCategoryList(), getTagList()]);
+---
+<section class="card-base author-card">
+    <a href={url("/about/")} aria-label="关于作者">
+        <ImageWrapper src={profile.avatar || ""} alt="" class="author-avatar" />
+        <strong>{profile.name}</strong>
+    </a>
+    <p>{profile.bio}</p>
+    <div class="author-stats">
+        <a href={url("/archive/")}><b>{posts.length}</b>文章</a>
+        <a href="#categories"><b>{categories.length}</b>分类</a>
+        <a href="#tags"><b>{tags.length}</b>标签</a>
+    </div>
+    <div class="author-links">
+        {profile.links.map(link => <a href={link.url} rel="me noopener" target="_blank">
+            <Icon name={link.icon} />{link.name}
+        </a>)}
+        <a href={url("/rss.xml")} target="_blank" rel="noopener" data-no-swup>
+            <Icon name="material-symbols:rss-feed-rounded" />订阅 RSS
+        </a>
+    </div>
+</section>
