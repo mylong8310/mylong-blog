@@ -1,16 +1,21 @@
 ---
-title: "11｜实验卡、升级门槛与复习卡"
 published: 2026-10-10
-description: "实验卡字段、升级门槛、复习七问与不合格升级示例。"
+lang: 'zh_CN'
+title: 11｜实验卡、升级门槛与复习卡
+description: 实验卡字段、升级门槛、复习七问与不合格升级示例。
 image: /art/trial-budget.svg
-tags: [实验卡, 升级门槛]
+tags:
+  - 实验卡
+  - 升级门槛
 category: 市场认知与多智能体
 draft: false
+source: halo
+haloName: qiushui-11-experiment-card
 ---
 
 # 实验卡字段
 
-experiment\_id；parent\_version；hypothesis；single\_change；snapshot\_id；data\_cutoff；baseline；evaluation\_window；metrics；compute\_budget；risk\_budget；stop\_conditions；results；attribution\_status；promotion\_decision；rollback\_target。
+experiment_id；parent_version；hypothesis；single_change；snapshot_id；data_cutoff；baseline；evaluation_window；metrics；compute_budget；risk_budget；stop_conditions；results；attribution_status；promotion_decision；rollback_target。
 
 # 升级门槛
 

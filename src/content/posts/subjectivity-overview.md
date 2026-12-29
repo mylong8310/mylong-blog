@@ -1,11 +1,16 @@
 ---
-title: "主体性、经验主义与反馈机制｜中西哲学与实践模型"
 published: 2026-10-05
-description: "研究主体性、内驱力、责任归因、反馈机制、制度边界与经验更新之间的关系。"
+lang: 'zh_CN'
+title: 主体性、经验主义与反馈机制｜中西哲学与实践模型
+description: 研究主体性、内驱力、责任归因、反馈机制、制度边界与经验更新之间的关系。
 image: /art/experiment-card.svg
-tags: [主体性, 反馈机制]
+tags:
+  - 主体性
+  - 反馈机制
 category: 哲学与认知
 draft: false
+source: halo
+haloName: subjectivity-overview
 ---
 
 > **核心命题**：真正需要研究的不是“善良是否让人赚不到钱”，而是**主体性、内驱力、责任归因、反馈机制、制度边界与经验更新**之间的关系。
@@ -23,21 +28,21 @@ draft: false
 
 # 核心公式
 
-$$
+```math
 长期结果=f(主体性,能力,认知,资源,制度,机会,反馈,运气,时间)
-$$
+```
 
-$$
+```math
 成熟帮助=善意+边界+责任+真实反馈
-$$
+```
 
-$$
+```math
 学习闭环=行动\rightarrow反馈\rightarrow反思\rightarrow模型更新\rightarrow再行动
-$$
+```
 
-$$
+```math
 经验固化=个案\rightarrow格言\rightarrow确认偏误\rightarrow拒绝反例\rightarrow旧模型强化
-$$
+```
 
 ---
 
@@ -68,11 +73,7 @@ $$
 进一步说：**成熟的善意不是替别人消灭代价，而是在提供资源与机会时，保留对方的主体性、责任和反馈。**
 
 - [01｜核心框架与索引](/posts/subjectivity-01-framework/)
-
 - [02｜思维导图与思维模型](/posts/subjectivity-02-mindmaps/)
-
 - 03｜中西典故、哲学与心理学对照（Notion 数据库，未迁移）
-
 - [04｜原视频观点与批判性分析](/posts/subjectivity-04-video-critique/)
-
 - [05｜实践应用与复习卡](/posts/subjectivity-05-practice/)

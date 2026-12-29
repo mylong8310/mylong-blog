@@ -1,11 +1,16 @@
 ---
-title: "07｜四 Agent：职责、权重与独立证据"
 published: 2026-10-10
-description: "职责不是平均投票，哪些对象可调权重，候选权重如何比较，更新节奏。"
+lang: 'zh_CN'
+title: 07｜四 Agent：职责、权重与独立证据
+description: 职责不是平均投票，哪些对象可调权重，候选权重如何比较，更新节奏。
 image: /art/agent-evidence.svg
-tags: [多智能体, 独立证据]
+tags:
+  - 多智能体
+  - 独立证据
 category: 市场认知与多智能体
 draft: false
+source: halo
+haloName: qiushui-07-four-agents
 ---
 
 # 职责不是平均投票

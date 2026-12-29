@@ -1,11 +1,17 @@
 ---
-title: "主体性 03｜中西典故、哲学与心理学对照"
 published: 2026-10-05
-description: "中国思想与典故、西方哲学、现代心理学连接与民间格言的对照。"
+lang: 'zh_CN'
+title: 主体性 03｜中西典故、哲学与心理学对照
+description: 中国思想与典故、西方哲学、现代心理学连接与民间格言的对照。
 image: /art/trial-budget.svg
-tags: [典故, 哲学, 心理学]
+tags:
+  - 典故
+  - 哲学
+  - 心理学
 category: 哲学与认知
 draft: false
+source: halo
+haloName: subjectivity-03-classics
 ---
 
 > 这里把经典文本、现代哲学和心理学并列，但**不把它们说成同一个理论**；只比较它们在“主体性—反馈—边界—经验更新”上的结构相似性。

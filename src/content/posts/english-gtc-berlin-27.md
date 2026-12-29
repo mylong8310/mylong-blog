@@ -1,11 +1,16 @@
 ---
-title: "英语复习｜GTC柏林演讲 B2–C1 精听语料27组（2026-10-22）"
 published: 2026-10-22
-description: "GTC 柏林演讲 B2–C1 精听语料 27 组。"
+lang: 'zh_CN'
+title: 英语复习｜GTC柏林演讲 B2–C1 精听语料27组（2026-10-22）
+description: GTC 柏林演讲 B2–C1 精听语料 27 组。
 image: /art/autumn-water.svg
-tags: [英语复习, 精听]
+tags:
+  - 英语复习
+  - 精听
 category: 英语学习
 draft: false
+source: halo
+haloName: english-gtc-berlin-27
 ---
 
 > **学习入口已升级**：**EN-20261022-01-A｜2026-10-22｜GTC英语27组｜Notion折叠复习版（非翻转闪卡）**（见 Notion 原笔记）。27张浅绿色双面卡片包含完整中文译文、逐词AI音频、按原声时间轴定位的链接、三篇英语故事和朗读入口；此页保留原始整理与知识笔记，建议优先打开新版回忆卡。

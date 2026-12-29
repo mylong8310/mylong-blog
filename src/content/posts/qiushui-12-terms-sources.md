@@ -1,11 +1,16 @@
 ---
-title: "12｜中英术语、来源与视频制作标准"
 published: 2026-10-10
-description: "中英术语索引、视频默认标准、版本与范围，以及 S01–S23 来源索引。"
+lang: 'zh_CN'
+title: 12｜中英术语、来源与视频制作标准
+description: 中英术语索引、视频默认标准、版本与范围，以及 S01–S23 来源索引。
 image: /art/autumn-water.svg
-tags: [术语, 来源]
+tags:
+  - 术语
+  - 来源
 category: 市场认知与多智能体
 draft: false
+source: halo
+haloName: qiushui-12-terms-sources
 ---
 
 # 术语索引
@@ -22,12 +27,12 @@ v1.0，整理日期 2026-10-10（北京时间）。哲学映射与工程方案�
 
 # 来源索引
 
-- S01｜[RD-Agent：原仓库](https://github.com/microsoft/RD-Agent)：代码与文档；抽查 [quant.py](http://quant.py) 的实验、编码、运行、反馈流程
-- S02｜[R&D-Agent-Quant，2025](https://arxiv.org/abs/2505.15155)：因子与模型联合优化；研究自动化，不代表完整实盘系统
+- S01｜[RD-Agent：原仓库](https://github.com/microsoft/RD-Agent)：代码与文档；抽查 [quant.py](http://quant.py/) 的实验、编码、运行、反馈流程
+- S02｜[R&amp;D-Agent-Quant，2025](https://arxiv.org/abs/2505.15155)：因子与模型联合优化；研究自动化，不代表完整实盘系统
 - S03｜[QuantaAlpha：原仓库](https://github.com/QuantaAlpha/QuantaAlpha)：自进化因子挖掘；仓库与论文版本的绩效口径不宜混用
 - S04｜[QuantaAlpha，2026](https://arxiv.org/abs/2602.07085)：轨迹变异、交叉、假设与代码一致性及复杂度控制
 - S05｜[AgentScope EvoTraders](https://github.com/agentscope-ai/agentscope-samples/blob/main/evotraders/README.md)：多角色协作、ReMe 记忆与交易反思；未运行复现
-- S06｜[evo-trader：原仓库](https://github.com/hhhmehmet/evo-trader)：抽查 [mutation.py](http://mutation.py) 与 generation\_[manager.py](http://manager.py)；参数演化不等于盈利
+- S06｜[evo-trader：原仓库](https://github.com/hhhmehmet/evo-trader)：抽查 [mutation.py](http://mutation.py/) 与 generation_[manager.py](http://manager.py/)；参数演化不等于盈利
 - S07｜[EvoAgentX：原仓库](https://github.com/ANative-Lab/EvoAgentX)：提示词与工作流优化；主要基准不是金融交易
 - S08｜[TwinMarket：原仓库](https://github.com/FreedomIntelligence/TwinMarket)：市场行为仿真与互动机制
 - S09｜[TwinMarket，2025](https://arxiv.org/abs/2502.01506)：多 Agent 互动与反馈产生模拟市场集体现象

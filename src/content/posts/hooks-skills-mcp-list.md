@@ -1,11 +1,17 @@
 ---
-title: "Hooks、Skills、MCP 高星名单与选用建议｜2026-10-23"
 published: 2026-10-23
-description: "Hooks、Skills、MCP 的高星项目名单与选用建议。"
+lang: 'zh_CN'
+title: Hooks、Skills、MCP 高星名单与选用建议｜2026-10-23
+description: Hooks、Skills、MCP 的高星项目名单与选用建议。
 image: /art/agent-evidence.svg
-tags: [Hooks, Skills, MCP]
+tags:
+  - Hooks
+  - Skills
+  - MCP
 category: AI 工具
 draft: false
+source: halo
+haloName: hooks-skills-mcp-list
 ---
 
 核对日期：2026-10-23（北京时间）。这是本次会话已核实名单的同步快照，未在保存时重新刷新星数。

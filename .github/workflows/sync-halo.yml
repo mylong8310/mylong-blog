@@ -1,0 +1,37 @@
+name: Sync Halo
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-halo-main
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+      - run: node scripts/sync_halo_to_pages.mjs
+      - run: |
+          git add -- src/content/posts
+          if git diff --cached --quiet -- src/content/posts; then
+            exit 0
+          fi
+          pnpm build
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Sync public Halo posts' -- src/content/posts
+          git push origin HEAD:main

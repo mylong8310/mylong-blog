@@ -1,15 +1,21 @@
 ---
-title: "从费曼的鸟到比特币｜名称、共识、缘起与网络社会（思维脉络·2026-11-15）"
 published: 2026-11-15
-description: "名称、共识、缘起与网络社会的思维脉络整理。"
+lang: 'zh_CN'
+title: 从费曼的鸟到比特币｜名称、共识、缘起与网络社会（思维脉络·2026-11-15）
+description: 名称、共识、缘起与网络社会的思维脉络整理。
 image: /art/review.svg
-tags: [费曼, 比特币, 共识]
+tags:
+  - 费曼
+  - 比特币
+  - 共识
 category: 哲学与认知
 draft: false
+source: halo
+haloName: feynman-bird-to-bitcoin
 ---
 
 > **核心线索**：从“知道名字不等于理解事物”出发，追问命名与共识如何形成；再以佛学“缘起性空”思考关系性存在，最后借比特币与网络社会观察技术、制度、价值和权力如何共同涌现。
-> 
+>
 > **笔记性质**：2026-11-15 对话思想脉络整理。明确区分经典文本、哲学解释、用户原创联想和有待验证的跨学科推演；非投资建议，亦非把佛教教义直接当作社会科学结论。
 
 ## 0｜一张思想路线图
@@ -110,7 +116,7 @@ draft: false
 1. [费曼《What Is Science?》（1966年演讲，1969年发表）](https://feynman.com/science/what-is-science/)
 2. [《庄子·齐物论》原文（中国哲学书电子化计划）](https://ctext.org/zhuangzi/ens?stdref=4%2F2%2F35&stdrefcode=1)
 3. [《金刚经·一合相分第三十》经文与讲记](https://old.ddc.shengyen.org/mobile/text/07-02-1/81.php)
-4. [龙树《中论·观四谛品》汉译（维基文库）](https://zh.wikisource.org/zh-hans/%E4%B8%AD%E8%AB%96_(%E4%BD%9B%E6%95%99)/24)
+4. [龙树《中论·观四谛品》汉译（维基文库）](https://zh.wikisource.org/zh-hans/%E4%B8%AD%E8%AB%96_%28%E4%BD%9B%E6%95%99%29/24)
 5. [中本聪比特币白皮书（Bitcoin.org）](https://bitcoin.org/bitcoin.pdf)
 6. 关联既有 Notion 资料：[主体性、经验主义与反馈机制｜中西哲学与实践模型](/posts/subjectivity-overview/)。
 

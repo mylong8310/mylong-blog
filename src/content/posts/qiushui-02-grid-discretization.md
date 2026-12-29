@@ -1,11 +1,16 @@
 ---
-title: "02｜网格、离散化与物理类比"
 published: 2026-10-10
-description: "网格的定义、盈利机制与边界，离散化与扩散的区别，数学与哲学类比。"
+lang: 'zh_CN'
+title: 02｜网格、离散化与物理类比
+description: 网格的定义、盈利机制与边界，离散化与扩散的区别，数学与哲学类比。
 image: /art/experiment-card.svg
-tags: [网格, 离散化]
+tags:
+  - 网格
+  - 离散化
 category: 市场认知与多智能体
 draft: false
+source: halo
+haloName: qiushui-02-grid-discretization
 ---
 
 # 网格的定义

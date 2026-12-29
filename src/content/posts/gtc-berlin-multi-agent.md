@@ -1,11 +1,16 @@
 ---
-title: "思维讨论｜GTC柏林演讲与多Agent架构启示（2026-10-22）"
 published: 2026-10-22
-description: "GTC 柏林演讲带来的多 Agent 架构启示。"
+lang: 'zh_CN'
+title: 思维讨论｜GTC柏林演讲与多Agent架构启示（2026-10-22）
+description: GTC 柏林演讲带来的多 Agent 架构启示。
 image: /art/group-behavior.svg
-tags: [GTC, 多智能体]
+tags:
+  - GTC
+  - 多智能体
 category: 哲学与认知
 draft: false
+source: halo
+haloName: gtc-berlin-multi-agent
 ---
 
 > 中心结论：黄仁勋这场演讲的重要变化不是单次芯片性能升级，而是把 AI 的应用单位从模型响应推进到具有模型、编排、安全边界、知识和工具的完整 Agent 系统。对既有多Agent量化项目是架构借鉴，不是推翻现行路线的理由。
@@ -43,7 +48,7 @@ AI 的五层蛋糕（five-layer cake）：
 | NVIDIA功能部件 | 含义 | 既有量化系统功能类比 |
 | --- | --- | --- |
 | Model | 推理、规划、感知 | Market / Signal / Supervisor调用的模型 |
-| Harness | 任务编排、状态和上下文 | Supervisor + decision\_cycle / AgentRun |
+| Harness | 任务编排、状态和上下文 | Supervisor + decision_cycle / AgentRun |
 | Secure Sandbox / Runtime | 独立授权、隔离和运行约束 | 对文件、网络、密钥与交易工具的执行权限控制 |
 | Knowledge | 结构化/非结构化业务知识 | 历史OHLC、新闻、PostgreSQL、Redis、审计数据 |
 | Tools | 仿真、计算和真实执行 | MT5 Bridge、回测工具、计算服务、Execution |
@@ -70,7 +75,7 @@ Physical AI应用涵盖电信网络、放疗机器人、自动驾驶以及人形
 
 **维持已定原则：先跑通端到端 → 用真实数据回测/模拟交易，与EA对照 → 验证各模块的边际贡献 → 调校参数与风险 → 有证据才做减法。**
 
-现有路线：PostgreSQL+Redis → decision\_cycle → EURUSD M15 Data Collector → Data Sentinel → MT5 Bridge只读 → Market/Signal → Supervisor → Critic → Risk硬规则 → Execution PAPER/MANUAL/AUTO → HTML Dashboard → Audit/Replay → Strategy Genome。
+现有路线：PostgreSQL+Redis → decision_cycle → EURUSD M15 Data Collector → Data Sentinel → MT5 Bridge只读 → Market/Signal → Supervisor → Critic → Risk硬规则 → Execution PAPER/MANUAL/AUTO → HTML Dashboard → Audit/Replay → Strategy Genome。
 
 优先在设计中标注需要的隔离点，不在当前阶段新增 Guardian / Observer 等Agent，也不因为演讲而推翻既定分工。
 

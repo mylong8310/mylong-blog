@@ -1,11 +1,17 @@
 ---
-title: "08｜自我迭代、涌现与相变"
 published: 2026-10-10
-description: "区分迭代、涌现与相变，以及一项候选对照实验。"
+lang: 'zh_CN'
+title: 08｜自我迭代、涌现与相变
+description: 区分迭代、涌现与相变，以及一项候选对照实验。
 image: /art/experiment-card.svg
-tags: [迭代, 涌现, 相变]
+tags:
+  - 迭代
+  - 涌现
+  - 相变
 category: 市场认知与多智能体
 draft: false
+source: halo
+haloName: qiushui-08-iteration-emergence
 ---
 
 # 迭代

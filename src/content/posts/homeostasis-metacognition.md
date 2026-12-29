@@ -1,11 +1,17 @@
 ---
-title: "思维讨论｜人体内稳态、观心、Supervisor 与认知边界（2026-10-20）"
 published: 2026-10-20
-description: "从人体内稳态、神经调节、观心与元认知，理解多 Agent 系统的自我监督与认知边界。"
+lang: 'zh_CN'
+title: 思维讨论｜人体内稳态、观心、Supervisor 与认知边界（2026-10-20）
+description: 从人体内稳态、神经调节、观心与元认知，理解多 Agent 系统的自我监督与认知边界。
 image: /art/experiment-card.svg
-tags: [内稳态, 元认知, 多智能体]
+tags:
+  - 内稳态
+  - 元认知
+  - 多智能体
 category: 哲学与认知
 draft: false
+source: halo
+haloName: homeostasis-metacognition
 ---
 
 > **中心命题**：从人体内稳态、神经调节、观心与元认知，理解多 Agent 系统的自我监督与认知边界。**类比是启发，不是机制等价，也不是项目性能证据。** 整理日期：2026-10-20。
@@ -42,7 +48,7 @@ draft: false
 
 不同激素和神经网络通过并行与交互调节，不是简单的上级命令下级。对应多个 Agent：识别独立信号，明确冲突处理。多个 Agent 一致时，也可能只是共享了同一偏差。
 
-### 非线性、延迟与适应（Nonlinearity, Delay & Adaptation）
+### 非线性、延迟与适应（Nonlinearity, Delay &amp; Adaptation）
 
 调节滞后会产生过冲、振荡；长期环境变化可能使旧参数失效。对应交易：过度追单、连续反向、权重漂移、策略失效。**必须用数据测量，不能单靠自然科学类比推出收益优势。**
 

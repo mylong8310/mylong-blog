@@ -1,16 +1,21 @@
 ---
-title: "09｜我们的开发架构与最小规则"
 published: 2026-10-10
-description: "原开发顺序、交易与研究两种节奏、最小硬规则与演化范围。"
+lang: 'zh_CN'
+title: 09｜我们的开发架构与最小规则
+description: 原开发顺序、交易与研究两种节奏、最小硬规则与演化范围。
 image: /art/group-behavior.svg
-tags: [开发架构, 最小规则]
+tags:
+  - 开发架构
+  - 最小规则
 category: 市场认知与多智能体
 draft: false
+source: halo
+haloName: qiushui-09-architecture-rules
 ---
 
 # 原开发顺序
 
-PostgreSQL+Redis → decision\_cycle 与快照 → EURUSD M15 Data Collector → Data Sentinel → MT5 只读桥 → Market+Signal → Supervisor+Critic → Python Risk Engine → PAPER/MANUAL/AUTO → Dashboard → Audit+Replay → Strategy Genome。此为目标路线，不表示已完成。
+PostgreSQL+Redis → decision_cycle 与快照 → EURUSD M15 Data Collector → Data Sentinel → MT5 只读桥 → Market+Signal → Supervisor+Critic → Python Risk Engine → PAPER/MANUAL/AUTO → Dashboard → Audit+Replay → Strategy Genome。此为目标路线，不表示已完成。
 
 # 交易与研究两种节奏
 

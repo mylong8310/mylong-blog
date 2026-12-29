@@ -22,3 +22,9 @@ pnpm preview --host 127.0.0.1
 - `src/content/spec/about.md` 保存关于页。页面布局样式在 `src/styles/journal.css`。
 
 提交前同时检查源文件和静态产物。草稿标记只会控制页面生成，无法隐藏已经提交的原文。
+
+## Halo 自动同步
+
+GitHub Actions 每 6 小时从 Halo 公开 API 同步已发布的公开文章，也可手动运行 Sync Halo。仅在文章有变化且构建成功后推送到 main，由 Cloudflare Pages 自动部署。同步不会删除文章。保留 `source: halo` 和 `haloName` 字段，在 Halo 编辑同步文章。本地可运行 `node scripts/sync_halo_to_pages.mjs`。
+
+整理 GPT 对话时，按时间顺序逐字保留每一轮原文，按日期分组，标明发言人和北京时间。将内部引用标记转换为清晰可点击的链接，保留 Mermaid 图表及其代码围栏。

@@ -1,11 +1,16 @@
 ---
-title: "03｜标的选择与市场状态"
 published: 2026-10-10
-description: "先问是否可交易，状态与尺度，组合相关性，研究资料如何使用。"
+lang: 'zh_CN'
+title: 03｜标的选择与市场状态
+description: 先问是否可交易，状态与尺度，组合相关性，研究资料如何使用。
 image: /art/group-behavior.svg
-tags: [标的选择, 市场状态]
+tags:
+  - 标的选择
+  - 市场状态
 category: 市场认知与多智能体
 draft: false
+source: halo
+haloName: qiushui-03-instrument-regime
 ---
 
 # 先问是否可交易

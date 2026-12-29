@@ -1,11 +1,16 @@
 ---
-title: "主体性 04｜原视频观点与批判性分析"
 published: 2026-10-05
-description: "保留原视频作者的逻辑，同时标出变量遗漏和推理跳跃。"
+lang: 'zh_CN'
+title: 主体性 04｜原视频观点与批判性分析
+description: 保留原视频作者的逻辑，同时标出变量遗漏和推理跳跃。
 image: /art/autumn-water.svg
-tags: [批判性分析, 主体性]
+tags:
+  - 批判性分析
+  - 主体性
 category: 哲学与认知
 draft: false
+source: halo
+haloName: subjectivity-04-video-critique
 ---
 
 # 原视频的核心观点
@@ -64,23 +69,23 @@ draft: false
 
 更强解释不是“我太善良”，而是：
 
-$$
+```math
 私人关系治理\rightarrow权责模糊\rightarrow评价标准模糊\rightarrow双方预期错位\rightarrow冲突
-$$
+```
 
 ---
 
 # 更完整的替代模型
 
-$$
+```math
 成熟帮助=资源支持+边界+责任+信息透明+可退出机制+真实反馈
-$$
+```
 
 而不是：
 
-$$
+```math
 帮助=替对方承担一切成本与结果
-$$
+```
 
 ---
 

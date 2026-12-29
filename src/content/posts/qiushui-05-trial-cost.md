@@ -1,11 +1,16 @@
 ---
-title: "05｜试错成本、冗余与停止边界"
 published: 2026-10-10
-description: "三层边界、冗余用途、算例不是建议，以及研究本身的成本。"
+lang: 'zh_CN'
+title: 05｜试错成本、冗余与停止边界
+description: 三层边界、冗余用途、算例不是建议，以及研究本身的成本。
 image: /art/trial-budget.svg
-tags: [试错成本, 停止边界]
+tags:
+  - 试错成本
+  - 停止边界
 category: 市场认知与多智能体
 draft: false
+source: halo
+haloName: qiushui-05-trial-cost
 ---
 
 # 三层边界

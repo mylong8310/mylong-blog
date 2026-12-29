@@ -1,11 +1,16 @@
 ---
-title: "主体性 01｜核心框架与索引"
 published: 2026-10-05
-description: "主体性知识库的核心框架与索引。"
+lang: 'zh_CN'
+title: 主体性 01｜核心框架与索引
+description: 主体性知识库的核心框架与索引。
 image: /art/group-behavior.svg
-tags: [主体性, 核心框架]
+tags:
+  - 主体性
+  - 核心框架
 category: 哲学与认知
 draft: false
+source: halo
+haloName: subjectivity-01-framework
 ---
 
 > **复习入口**：把“善良/收费/门槛”的表层讨论，统一还原成六个变量：**主体性、动机、能力、责任、反馈、制度**。
@@ -56,15 +61,15 @@ draft: false
 
 现实通常是：
 
-$$
+```math
 Y=f(X_1,X_2,X_3,...,X_n)
-$$
+```
 
 经验格言却常压缩成：
 
-$$
+```math
 X_1\rightarrow Y
-$$
+```
 
 例如：
 
@@ -96,15 +101,15 @@ $$
 
 ### 坏的经验主义
 
-$$
+```math
 个案\rightarrow固定规则\rightarrow确认偏误\rightarrow拒绝反例
-$$
+```
 
 ### 好的经验学习
 
-$$
+```math
 经验\rightarrow假设\rightarrow测试\rightarrow反馈\rightarrow更新
-$$
+```
 
 所以：
 

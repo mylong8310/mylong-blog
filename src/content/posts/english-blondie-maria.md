@@ -1,11 +1,16 @@
 ---
-title: "Blondie《Maria》｜英语短语与语境学习"
 published: 2026-11-28
-description: "通过 Blondie《Maria》学习英语短语与语境。"
+lang: 'zh_CN'
+title: Blondie《Maria》｜英语短语与语境学习
+description: 通过 Blondie《Maria》学习英语短语与语境。
 image: /art/agent-evidence.svg
-tags: [英语短语, 语境学习]
+tags:
+  - 英语短语
+  - 语境学习
 category: 英语学习
 draft: false
+source: halo
+haloName: english-blondie-maria
 ---
 
 学习来源：Blondie《Maria》（1999）；本次对话中的英语学习笔记。以下为短语释义及原创扩展例句，不是完整歌词或逐行歌词转录。
@@ -85,6 +90,6 @@ draft: false
 
 先听歌曲原声，再读短语，在具体场景中模仿语音、连读和语调；遇到相似表达时记录真实出处。反复实践后，由自己总结观察到的语言规律。
 
-\[ \] 已听原声并能辨认重点短语 \[ \] 能在生活场景中自然使用 \[ \] 记录新的真实语料与自己的发现
+[ ]  已听原声并能辨认重点短语 [ ]  能在生活场景中自然使用 [ ]  记录新的真实语料与自己的发现
 
 说明：扩展例句为本次学习整理的原创示例，不声称来自母语者语料库；歌曲中的诗性表达不宜当作普通日常固定搭配。

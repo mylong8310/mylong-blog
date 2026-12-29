@@ -1,11 +1,16 @@
 ---
-title: "06｜认错与复盘：拒绝事后合理化"
 published: 2026-10-10
-description: "市场永远是对的的操作含义、冻结决策证据、三种归因状态与成长的标准。"
+lang: 'zh_CN'
+title: 06｜认错与复盘：拒绝事后合理化
+description: 市场永远是对的的操作含义、冻结决策证据、三种归因状态与成长的标准。
 image: /art/autumn-water.svg
-tags: [复盘, 归因]
+tags:
+  - 复盘
+  - 归因
 category: 市场认知与多智能体
 draft: false
+source: halo
+haloName: qiushui-06-review
 ---
 
 # 市场永远是对的：操作含义

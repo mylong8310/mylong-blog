@@ -1,11 +1,17 @@
 ---
-title: "CFD、永续合约、ADL 与平台风控机制知识库"
 published: 2026-09-29
-description: "CFD、永续合约、ADL 与平台风控机制的知识整理。"
+lang: 'zh_CN'
+title: CFD、永续合约、ADL 与平台风控机制知识库
+description: CFD、永续合约、ADL 与平台风控机制的知识整理。
 image: /art/autumn-water.svg
-tags: [CFD, 永续合约, ADL]
+tags:
+  - CFD
+  - 永续合约
+  - ADL
 category: 市场与金融知识
 draft: false
+source: halo
+haloName: cfd-perpetual-adl-kb
 ---
 
 > 本页用于以后查阅：CFD、现货、永续合约、A-book、B-book、负余额保护、保证金强平、保险基金、ADL，以及平台/经纪商尽调清单。

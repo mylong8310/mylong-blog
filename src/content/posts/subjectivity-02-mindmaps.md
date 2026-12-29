@@ -1,11 +1,16 @@
 ---
-title: "主体性 02｜思维导图与思维模型"
 published: 2026-10-05
-description: "总体思维导图，以及主体性闭环、经验固化、帮助四象限等模型。"
+lang: 'zh_CN'
+title: 主体性 02｜思维导图与思维模型
+description: 总体思维导图，以及主体性闭环、经验固化、帮助四象限等模型。
 image: /art/review.svg
-tags: [思维模型, 主体性]
+tags:
+  - 思维模型
+  - 主体性
 category: 哲学与认知
 draft: false
+source: halo
+haloName: subjectivity-02-mindmaps
 ---
 
 # 总体思维导图
@@ -69,13 +74,13 @@ flowchart LR
 
 # 模型 D：外部规则与内部主体性的替代关系
 
-$$
+```math
 自我调节能力越弱\Rightarrow越需要清晰的外部规则
-$$
+```
 
-$$
+```math
 主体性越强\Rightarrow越可以减少过程控制，但仍需保留边界与风险约束
-$$
+```
 
 注意：这不是说“高主体性的人不需要制度”。制度仍负责防范利益冲突、信息不对称和尾部风险。
 
@@ -96,9 +101,9 @@ flowchart LR
 
 不要只问“有没有成功的人”，而要问：
 
-$$
+```math
 期望收益=P(成功)\times收益-P(失败)\times损失
-$$
+```
 
 还应观察：中位数结果、最大回撤、尾部损失、存活率、样本选择方式、时间窗口。
 

@@ -1,11 +1,16 @@
 ---
-title: "01｜核心框架与索引"
 published: 2026-10-10
-description: "研究结论、证据分级 A–D、多语言检索范围与查阅路径。"
+lang: 'zh_CN'
+title: 01｜核心框架与索引
+description: 研究结论、证据分级 A–D、多语言检索范围与查阅路径。
 image: /art/agent-evidence.svg
-tags: [研究结论, 证据分级]
+tags:
+  - 研究结论
+  - 证据分级
 category: 市场认知与多智能体
 draft: false
+source: halo
+haloName: qiushui-01-core-framework
 ---
 
 # 研究结论
@@ -27,5 +32,3 @@ A：原仓库或论文明确描述；B：已抽查关键代码、未运行；C�
 # 补充技术专题索引（2026-10-14）
 
 - **13｜MT5 原生 MCP 接入实测全记录与多 Agent 集成方案（2026-10-14）**（见 Notion 原笔记）：含 100 根 EURUSD M15 实测、401 与 PowerShell 排障、可分裂导图、MCP Adapter/PVE 部署与风控边界。基础行情已通过，持续采集和交易执行尚未验收。
-
-

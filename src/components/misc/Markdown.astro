@@ -41,3 +41,43 @@ document.addEventListener("click", function (e: MouseEvent) {
     }
 });
 </script>
+
+<script>
+// Render ```mermaid code blocks as diagrams (client-side, lazy-loaded).
+async function renderMermaidBlocks() {
+    const blocks = Array.from(
+        document.querySelectorAll<HTMLElement>('.markdown-content pre[data-language="mermaid"]'),
+    ).filter((pre) => !pre.closest("[data-mermaid-rendered]"));
+    if (blocks.length === 0) return;
+    const { default: mermaid } = await import("mermaid");
+    const dark = document.documentElement.classList.contains("dark");
+    mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+    let i = 0;
+    for (const pre of blocks) {
+        const figure = pre.closest<HTMLElement>(".expressive-code") ?? pre;
+        if (figure.closest("[data-mermaid-rendered]")) continue;
+        const lines = Array.from(pre.querySelectorAll<HTMLElement>("code .ec-line .code"));
+        const source = (lines.length ? lines.map((l) => l.textContent ?? "").join("\n") : pre.textContent ?? "").trim();
+        if (!source) continue;
+        const holder = document.createElement("div");
+        holder.className = "mermaid-diagram";
+        holder.setAttribute("data-mermaid-rendered", "true");
+        holder.style.cssText = "display:flex;justify-content:center;overflow-x:auto;margin:1rem 0;";
+        try {
+            const { svg } = await mermaid.render("mermaid-diagram-" + Date.now() + "-" + i++, source);
+            holder.innerHTML = svg;
+            const svgEl = holder.querySelector("svg");
+            if (svgEl) {
+                svgEl.style.maxWidth = "100%";
+                svgEl.style.height = "auto";
+            }
+            figure.replaceWith(holder);
+        } catch (err) {
+            console.warn("Mermaid render failed, keeping code block", err);
+        }
+    }
+}
+renderMermaidBlocks();
+document.addEventListener("swup:content:replace", renderMermaidBlocks);
+document.addEventListener("astro:page-load", renderMermaidBlocks);
+</script>

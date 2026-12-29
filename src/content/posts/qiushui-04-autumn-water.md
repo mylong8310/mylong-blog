@@ -1,11 +1,16 @@
 ---
-title: "04｜《秋水》：空间、时间与认知"
 published: 2026-10-10
-description: "井蛙、夏虫、曲士与样本范围、周期、解释框架的映射；给判断注明范围，允许弃权。"
+lang: 'zh_CN'
+title: 04｜《秋水》：空间、时间与认知
+description: 井蛙、夏虫、曲士与样本范围、周期、解释框架的映射；给判断注明范围，允许弃权。
 image: /art/review.svg
-tags: [秋水, 认知边界]
+tags:
+  - 秋水
+  - 认知边界
 category: 市场认知与多智能体
 draft: false
+source: halo
+haloName: qiushui-04-autumn-water
 ---
 
 # 原文与映射

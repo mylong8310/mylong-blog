@@ -1,11 +1,15 @@
 ---
-title: "英语复习｜人体24小时：Insulin、Serotonin 与 Melatonin（2026-10-20）"
 published: 2026-10-20
-description: "人体 24 小时主题的英语复习笔记。"
+lang: 'zh_CN'
+title: 英语复习｜人体24小时：Insulin、Serotonin 与 Melatonin（2026-10-20）
+description: 人体 24 小时主题的英语复习笔记。
 image: /art/trial-budget.svg
-tags: [英语复习]
+tags:
+  - 英语复习
 category: 英语学习
 draft: false
+source: halo
+haloName: english-insulin-serotonin-melatonin
 ---
 
 > **定位**：情境记忆 + 生理机制 + 主动回忆。以 10 个原始词为主，拓展同一知识网络中的 Dopamine / Endorphin / Epinephrine / Tryptophan 等。整理日期：2026-10-20。

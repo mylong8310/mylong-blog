@@ -1,11 +1,16 @@
 ---
-title: "在线视频音频解析与扑克牌式英语闪卡标准"
 published: 2026-10-22
-description: "在线视频音频解析与扑克牌式英语闪卡的标准流程。"
+lang: 'zh_CN'
+title: 在线视频音频解析与扑克牌式英语闪卡标准
+description: 在线视频音频解析与扑克牌式英语闪卡的标准流程。
 image: /art/experiment-card.svg
-tags: [英语闪卡, 学习流程]
+tags:
+  - 英语闪卡
+  - 学习流程
 category: 英语学习
 draft: false
+source: halo
+haloName: english-video-flashcard-sop
 ---
 
 > **长期复用规则（2026-10-22）**：英语学习卡的“Card”指扑克牌式正反面翻转，不能用 Notion Toggle（折叠块）冒充。以浅绿色为主；正面有英文语块和完整英文练习句、原声及 AI 朗读；背面有语块释义和通顺精准的中文译文；支持翻牌、上一张/下一张、会/不会记录。
@@ -14,7 +19,7 @@ draft: false
 
 用户明确提供的网址：[YT5S 中文站](https://yt5s.biz/zh-cnwr200/)。
 
-- 2026-10-22针对 GTC 柏林视频实测：解析成功，无需 CAPTCHA；实际返回的是约86.95 MB 的 128 kbps M4A 音频（93分54秒），不是MP3。下载链接指向外部媒体域名 [dx31.videodownapi.com](http://dx31.videodownapi.com)；在完成文件类型和实际内容检查前，不应假定下载安全或成功。网站展示的 MP3 选项不代表该视频一定提供 MP3。
+- 2026-10-22针对 GTC 柏林视频实测：解析成功，无需 CAPTCHA；实际返回的是约86.95 MB 的 128 kbps M4A 音频（93分54秒），不是MP3。下载链接指向外部媒体域名 [dx31.videodownapi.com](http://dx31.videodownapi.com/)；在完成文件类型和实际内容检查前，不应假定下载安全或成功。网站展示的 MP3 选项不代表该视频一定提供 MP3。
 - 本网站为第三方工具，不是 YouTube 官方服务；未作全面安全审计，不声称绝对安全。域名、广告和重定向可能变化。不要输入账号、验证码、密码，不装未知程序或扩展。
 - 下载与剪辑应限于获得授权的原始音视频；确认格式与文件内容后，再用 ffmpeg 处理。下载出错才考虑 yt-dlp 或其它成熟方案。
 
@@ -31,6 +36,7 @@ draft: false
 ## 参考与现有实例
 
 - **EN-20261022-01-A｜2026-10-22｜GTC英语27组｜Notion折叠复习版（非翻转闪卡）**（见 Notion 原笔记）
+
   - [2026-10-22 黄仁勋 GTC Berlin 演讲](https://youtu.be/aQU7SXOPMEw)
 - [YouTube 下载器 yt-dlp](https://github.com/yt-dlp/yt-dlp)
 - [FFmpeg](https://ffmpeg.org/)

@@ -1,18 +1,23 @@
 ---
-title: "14｜全球金融交易标的分类母表与 Instrument Layer"
 published: 2026-10-15
-description: "全球金融交易标的的分类母表与 Instrument Layer。"
+lang: 'zh_CN'
+title: 14｜全球金融交易标的分类母表与 Instrument Layer
+description: 全球金融交易标的的分类母表与 Instrument Layer。
 image: /art/agent-evidence.svg
-tags: [标的分类, Instrument Layer]
+tags:
+  - 标的分类
+  - Instrument Layer
 category: 市场认知与多智能体
 draft: false
+source: halo
+haloName: qiushui-14-instrument-layer
 ---
 
 > **定位**：这是多 Agent 量化项目的“金融资产总分类母表”。统一回答：底层标的是什么、实际交易工具是什么、在哪里交易、系统通过什么 Adapter 接入。专题细节仍保留在原有页面，不重复复制。
 
 # 1｜四个维度
 
-**Underlying**：黄金、BTC、原油、NVIDIA、S&P 500、利率等底层经济风险对象。
+**Underlying**：黄金、BTC、原油、NVIDIA、S&amp;P 500、利率等底层经济风险对象。
 
 **Instrument**：Spot、Stock、ETF、Futures、Options、CFD、Perpetual 等实际交易工具。
 
@@ -33,7 +38,7 @@ draft: false
 | 农产品 | 谷物/软商品/畜牧 | Corn、Wheat、Coffee、Cocoa | 农业商品 | Futures、Options | 天气、季节性、库存 |
 | 工业金属 | 铜/铝/镍/锌 | Copper、Nickel | 工业原料 | Futures、Options、CFD | 制造业与供需周期 |
 | 股票 Equity | 普通股/ADR/REIT | NVIDIA、Apple、REIT | 企业所有权或对应权益 | Stock、Options、CFD | 公司基本面和市场估值 |
-| 指数 Index | 股票/行业指数 | S&P 500、NASDAQ-100 | 一篮子资产的统计指标 | Futures、ETF、Options、CFD | 指数本身通常不是直接持有的证券 |
+| 指数 Index | 股票/行业指数 | S&amp;P 500、NASDAQ-100 | 一篮子资产的统计指标 | Futures、ETF、Options、CFD | 指数本身通常不是直接持有的证券 |
 | ETF | 股票/债券/商品/加密 ETF | SPY、QQQ、GLD | 交易所上市基金份额 | ETF、Options | 一笔交易获得组合敞口 |
 | 固定收益 | 国债/企业债/MBS/ABS | US Treasuries | 债权及证券化现金流 | Cash Bond、ETF、Futures、Options | 利率、久期、信用风险 |
 | 利率 | 利率/国债衍生品 | SOFR Futures、Treasury Futures | 对利率和债券风险定价 | Futures、Options、Swap | 宏观金融核心市场 |
@@ -88,7 +93,7 @@ Crypto 的子类/标签，其定价高度受社区、叙事和注意力影响，
 
 **Underlying → Instrument → Venue → Adapter → Quant Core**
 
-Quant Core 必须 asset-class agnostic。市场差异通过 **Instrument Specification + Market Adapter + Risk Plugin + Execution Adapter** 注入，而不是重写 decision\_cycle、Orchestrator、Supervisor、Audit、Replay。
+Quant Core 必须 asset-class agnostic。市场差异通过 **Instrument Specification + Market Adapter + Risk Plugin + Execution Adapter** 注入，而不是重写 decision_cycle、Orchestrator、Supervisor、Audit、Replay。
 
 # 5｜Instrument Master 建议字段
 

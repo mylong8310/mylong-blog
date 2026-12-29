@@ -1,11 +1,16 @@
 ---
-title: "10｜全球开源项目对照与借鉴顺序"
 published: 2026-10-10
-description: "研究闭环、多样性与策略血统、记忆与流程、涌现与新研究，以及证据限制。"
+lang: 'zh_CN'
+title: 10｜全球开源项目对照与借鉴顺序
+description: 研究闭环、多样性与策略血统、记忆与流程、涌现与新研究，以及证据限制。
 image: /art/review.svg
-tags: [开源项目, 借鉴顺序]
+tags:
+  - 开源项目
+  - 借鉴顺序
 category: 市场认知与多智能体
 draft: false
+source: halo
+haloName: qiushui-10-open-source
 ---
 
 # 首选研究闭环

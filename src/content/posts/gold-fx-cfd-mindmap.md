@@ -1,11 +1,17 @@
 ---
-title: "黄金、外汇、CFD、永续、A/B-Book与ADL｜关键问题思维导图"
 published: 2026-09-29
-description: "黄金、外汇、CFD、永续合约、A/B-Book 与 ADL 的关键问题思维导图。"
+lang: 'zh_CN'
+title: 黄金、外汇、CFD、永续、A/B-Book与ADL｜关键问题思维导图
+description: 黄金、外汇、CFD、永续合约、A/B-Book 与 ADL 的关键问题思维导图。
 image: /art/trial-budget.svg
-tags: [黄金, 外汇, CFD]
+tags:
+  - 黄金
+  - 外汇
+  - CFD
 category: 市场与金融知识
 draft: false
+source: halo
+haloName: gold-fx-cfd-mindmap
 ---
 
 > **用途**：这不是普通政策摘要，而是把这一轮你反复追问、真正需要打通的概念按因果关系连接起来。核心主线是：**交易产品是什么 → 平台怎么承接风险 → 穿仓怎么处理 → ADL为什么存在 → 中国大陆9月30日新规到底管什么。**
@@ -320,7 +326,7 @@ ESMA对零售CFD同样把负余额保护定义为：客户不能损失超过专�
 - [中国证监会：综合整治非法跨境证券期货基金经营活动实施方案](https://www.csrc.gov.cn/csrc/c100028/c7634326/content.shtml)
 - [国家外汇管理局：防范外汇按金风险 谨防财产损失](https://www.safe.gov.cn/safe/2018/0914/10112.html)
 - [FCA：CFD零售客户限制与负余额保护](https://www.fca.org.uk/publications/policy-statements/ps19-18-restricting-contract-for-difference-products)
-- [ESMA：Negative Balance Protection Q&A](https://www.esma.europa.eu/publications-data/questions-answers/1981)
+- [ESMA：Negative Balance Protection Q&amp;A](https://www.esma.europa.eu/publications-data/questions-answers/1981)
 - [Binance：Auto-Deleveraging (ADL)](https://www.binance.com/en-IA/support/faq/detail/360033525471)
 - [Binance：Futures Insurance Fund](https://www.binance.com/zh-CN/support/faq/detail/360033525371)
 - [OKX：自动减仓（ADL）机制](https://www.okx.com/zh-hans/help/iv-introduction-to-auto-deleveraging-adl)
